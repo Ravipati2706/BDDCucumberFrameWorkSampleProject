@@ -1,0 +1,81 @@
+Feature file creation rules: 
+
+Given: Preconditions are mentioned in the Given keyword. The Steps of the Given keyword put the system in to a known state, which is necessary for the user action. Avoid talking about user interaction in Given Steps.
+
+When: The purpose of the When Steps is to describe the user action.
+
+Then: The purpose of Then Steps is to observe the expected output. The observations should be related to the business value/benefit of your Feature description.
+
+And: This is used for statements that are an addition to the previous Steps and represent positives statements.
+
+But: This is used for statements that are an addition to previous Steps and represent negative statements.
+ 
+In a Step Definitions file, And and But are listed as Given/When/Then, the keyword that they appear after. There are no And and But keywords in Step Definitions.
+
+
+Example scenario 1:
+Feature: login Page
+  In order to test login page
+  As a Registered user
+  I want to specify the login conditions
+
+
+#Scenario: Amazon Login Page
+    #Given user is on Amazon landing page
+    #Given Sign in button is present on screen
+    #When user clicks on Sign in button
+    #Then user can see login screen
+    #When user enters "naveen@gmail.com" in username field
+    #When user enters "test@123" in password field
+    #When user clicks Sign in button
+    #Then user is on home page
+    #Then title of home page is "Amazon" 
+    
+
+Scenario: Amazon Login Page
+    Given user is on Amazon landing page
+    And Sign in button is present on screen
+    When user clicks on Sign in button
+    Then user is displayed login screen
+    When user enters "naveen@gmail.com" in username field
+    And user enters "test@123" in password field
+    And user clicks Sign in button
+    Then user is on home page
+    And title of home page is "Amazon"
+    But Sign in button is not present
+ 
+
+Example scenario 2:
+
+Feature: Amazon Home Page
+  In order to test Amazon Home Page of application
+  As a Registered user
+  I want to specify the features of home page
+
+  Scenario: Home Page Top Panel Section
+    Given user is on Amazon home page
+    Then user gets a Amazon search field
+    And username is also displayed next to search field
+    And Amazon logo is also displayed
+    And Cart link is also displayed
+
+  Scenario: Amazon Todays Deals section
+    Given user is on Amazon home page
+    When user scrolls down to Todays Deals section
+    Then user gets the list of multiple products
+    And user gets product image and price details
+    And user can see more products by clicking on carousel
+
+  Scenario: Amazon Footer Links section
+    Given user is on Amazon home page
+    When user scrolls down to footer of the page
+    Then user gets all Country links
+    |Australia|
+    |Brazil|
+    |China|
+    And user gets all amazon services links
+    |Amazon Business|
+    |Amazon Web Services|
+    And User gets all privacy policy links
+    |Privacy Notice|
+    |Use & Sale|

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="62.512" tests="2" skipped="0" failures="0" errors="0">
+<testcase classname="Free CRM create new contact" name="Free CRM create a new contact Test - Example #1.1" time="31.129">
+<system-out><![CDATA[
+Given User is present on Login Page.........................................passed
+When Title of the Login Page is FREE CRM....................................passed
+Then User enters the "reddybabuaa" and "bolleddupati".......................passed
+Then User clicks on Login button............................................passed
+Then User is on Homepage....................................................passed
+Then User moves to contacts link............................................passed
+Then User enters contact details "John" and "bruck" and "QA"................passed
+Then Close the browser......................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Free CRM create new contact" name="Free CRM create a new contact Test - Example #1.2" time="31.196">
+<system-out><![CDATA[
+Given User is present on Login Page.........................................passed
+When Title of the Login Page is FREE CRM....................................passed
+Then User enters the "reddybabuaa" and "bolleddupati".......................passed
+Then User clicks on Login button............................................passed
+Then User is on Homepage....................................................passed
+Then User moves to contacts link............................................passed
+Then User enters contact details "peter" and "stub" and "DEV"...............passed
+Then Close the browser......................................................passed
+]]></system-out>
+</testcase>
+</testsuite>

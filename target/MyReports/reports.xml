@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="60.458" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="Free CRM Login Feature Test" name="Free CRM Login Test Scenario - Example #1.1" time="60.326">
+<system-out><![CDATA[
+Given User is present on Login Page.........................................passed
+When Title of the Login Page is FREE CRM....................................passed
+Then User enters the "reddybabuaa" and "bolleddupati".......................passed
+Then User clicks on Login button............................................passed
+Then User is on Homepage....................................................passed
+Then Close the browser......................................................passed
+]]></system-out>
+</testcase>
+</testsuite>
